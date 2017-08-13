@@ -14,6 +14,7 @@ brief memo, have to rewrite
 
 ## Pages
 
+<pre>
 +----index.html---------------+
 |+----Vue--------------------+|
 ||+----UtabHeader Component-+||
@@ -21,9 +22,11 @@ brief memo, have to rewrite
 ||+-------------------------+||
 |+---------------------------+|
 +-----------------------------+
+</pre>
 
 ## Stores
 
+<pre>
 [page-component] mounted() @src/pages/?.vue -> [store] initialize @ src/stores.js ( -> Background APIs -> ) -> [store] getters @ src/stores.js
 [page-component] events @src/pages/?.vue -> [store] actions @ src/stores.js -> Background APIs (Utab, Auth, ...etc) @ src/stores.js & src/lib/?.js
-
+</pre>
