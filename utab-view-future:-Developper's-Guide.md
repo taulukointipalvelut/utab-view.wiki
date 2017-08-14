@@ -1,4 +1,4 @@
-brief memo, have to rewrite
+brief memo, must be rewritten
 
 # Overview
  - Vue (Vue-router + Vuex + Element UI)
